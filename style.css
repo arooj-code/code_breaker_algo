@@ -1,0 +1,56 @@
+/* ============================================================
+   CODEBREAKERS — shared stylesheet
+   ============================================================ */
+:root {
+  --bg: #070b18; --bg-2: #0b1226; --card: #101a33; --card-2: #14203d;
+  --border: rgba(120, 160, 255, 0.14); --border-2: rgba(120, 160, 255, 0.28);
+  --text: #e8eefc; --muted: #8ea0c4; --blue: #4d8dff; --cyan: #39e0ff;
+  --purple: #9b6cff; --green: #4dffa6; --red: #ff6b81;
+  --radius: 16px; --mono: ui-monospace, Consolas, monospace; --sans: "Inter", system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--sans); background: var(--bg); color: var(--text);
+  min-height: 100vh; line-height: 1.6; -webkit-font-smoothing: antialiased;
+}
+/* Nav */
+.nav { position: sticky; top: 0; z-index: 50; background: rgba(7,11,24,.85); border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); }
+.nav-inner { max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 28px; }
+.brand { font-weight: 700; letter-spacing: 0.14em; font-size: 14px; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.brand-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 12px var(--cyan); }
+.nav-links { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
+.nav-links a { color: var(--muted); text-decoration: none; font-size: 13.5px; padding: 8px 14px; border-radius: 10px; transition: .2s; }
+.nav-links a:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+.nav-links a.active { color: var(--cyan); background: rgba(57, 224, 255, 0.08); }
+/* Layout & Type */
+.container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 60px 0; }
+h1 { font-size: clamp(32px, 5vw, 54px); line-height: 1.1; }
+h2 { font-size: 28px; margin-bottom: 16px; }
+p { color: var(--muted); margin-bottom: 12px; }
+.eyebrow { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cyan); font-weight: 600; margin-bottom: 8px; }
+.mono { font-family: var(--mono); }
+/* Cards & Buttons */
+.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 10px; font-family: inherit; font-size: 14px; font-weight: 600; border: none; cursor: pointer; text-decoration: none; transition: .2s; }
+.btn-primary { color: #061024; background: var(--cyan); }
+.btn-primary:hover { background: var(--blue); color: white; }
+.btn-ghost { color: var(--text); background: rgba(255,255,255,0.05); border: 1px solid var(--border); }
+.btn-ghost:hover { background: rgba(255,255,255,0.1); }
+.btn:disabled { opacity: .4; cursor: not-allowed; }
+/* Game & Visualizations Specific */
+.input-field { background: #000; border: 2px solid var(--border-2); color: var(--cyan); font-family: var(--mono); font-size: 24px; padding: 12px; border-radius: 8px; text-align: center; letter-spacing: 0.5em; outline: none; width: 100%; max-width: 300px; }
+.input-field:focus { border-color: var(--cyan); box-shadow: 0 0 15px rgba(57, 224, 255, 0.3); }
+.bit { display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border-radius: 8px; font-family: var(--mono); font-size: 18px; background: rgba(255,255,255,0.05); border: 1px solid var(--border); margin: 0 2px; }
+.bit.match { background: rgba(57, 224, 255, 0.2); border-color: var(--cyan); color: var(--cyan); }
+.history-log { margin-top: 20px; font-family: var(--mono); font-size: 16px; border-collapse: collapse; width: 100%; }
+.history-log th, .history-log td { padding: 8px 12px; border-bottom: 1px solid var(--border); text-align: left; }
+.history-log th { color: var(--muted); font-size: 12px; text-transform: uppercase; }
+.feedback { padding: 16px; border-radius: 8px; margin-top: 16px; font-weight: bold; }
+.feedback.success { background: rgba(77, 255, 166, 0.1); border: 1px solid var(--green); color: var(--green); }
+.feedback.error { background: rgba(255, 107, 129, 0.1); border: 1px solid var(--red); color: var(--red); }
+/* Grid */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+@media (max-width: 768px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+.footer { border-top: 1px solid var(--border); padding: 24px; text-align: center; color: var(--muted); font-size: 13px; margin-top: 40px; }
