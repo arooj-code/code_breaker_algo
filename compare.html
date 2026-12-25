@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Compare — CODEBREAKERS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="nav"><div class="nav-inner">
+        <a href="index.html" class="brand"><span class="brand-dot"></span> CODEBREAKERS</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a><a href="game.html">Play</a>
+            <a href="decrease.html">Decrease & Conquer</a><a href="exhaustive.html">Exhaustive Search</a>
+            <a href="compare.html">Compare</a><a href="learn.html">Learn</a><a href="quiz.html">Quiz</a>
+        </div>
+    </div></nav>
+
+    <div class="container section">
+        <h2>Algorithm Comparison</h2>
+        <table class="history-log" style="margin-top:20px;">
+            <thead><tr><th>Feature</th><th>Decrease & Conquer</th><th>Exhaustive Search</th></tr></thead>
+            <tbody>
+                <tr><td>Design Technique</td><td>Decrease & Conquer</td><td>Brute Force</td></tr>
+                <tr><td>Questions Required</td><td class="mono" style="color:var(--cyan)">Exactly n</td><td class="mono" style="color:var(--cyan)">1 to 2^n</td></tr>
+                <tr><td>Best-case Time</td><td class="mono">Θ(n)</td><td class="mono">Θ(n)</td></tr>
+                <tr><td>Worst-case Time</td><td class="mono" style="color:var(--green)">Θ(n)</td><td class="mono" style="color:var(--red)">Θ(n · 2^n)</td></tr>
+                <tr><td>Auxiliary Space</td><td class="mono">Θ(n)</td><td class="mono">Θ(n)</td></tr>
+            </tbody>
+        </table>
+        <div class="card" style="margin-top:24px;">
+            <h3>Conclusion</h3>
+            <p>Algorithm 1 (Decrease & Conquer) is vastly superior because its time complexity is strictly linear (Θ(n)). Algorithm 2 (Exhaustive Search) grows exponentially (Θ(n · 2^n)), meaning even an n=30 bit code would take billions of operations to solve.</p>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>

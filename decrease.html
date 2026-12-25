@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Decrease & Conquer — CODEBREAKERS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="nav"><div class="nav-inner">
+        <a href="index.html" class="brand"><span class="brand-dot"></span> CODEBREAKERS</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a><a href="game.html">Play</a>
+            <a href="decrease.html">Decrease & Conquer</a><a href="exhaustive.html">Exhaustive Search</a>
+            <a href="compare.html">Compare</a><a href="learn.html">Learn</a><a href="quiz.html">Quiz</a>
+        </div>
+    </div></nav>
+
+    <div class="container section">
+        <h2>Algorithm 1: Decrease & Conquer</h2>
+        <p>This algorithm finds the secret code in exactly <em>n</em> questions. It asks specific strings (like 000, 100, 110...) and compares consecutive answers.</p>
+        
+        <div class="card" id="dc-setup">
+            <select id="dc-length" class="input-field" style="letter-spacing:normal; padding:8px;">
+                <option value="4">4 bits</option><option value="5">5 bits</option>
+            </select>
+            <button class="btn btn-primary" id="dc-start" style="margin-top:16px;">Start Visualization</button>
+        </div>
+
+        <div class="card" id="dc-viz" style="display:none; margin-top:20px;">
+            <p>Hidden Secret Code: <strong id="dc-secret" class="mono" style="font-size:24px; color:var(--cyan); transition:filter 0.5s;"></strong></p>
+            <hr style="border-color:var(--border); margin:20px 0;">
+            <div id="dc-output"></div>
+            <div style="margin-top:20px; display:flex; gap:10px;">
+                <button class="btn btn-ghost" id="dc-prev">Previous Step</button>
+                <button class="btn btn-primary" id="dc-next">Next Step</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
